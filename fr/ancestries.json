@@ -21,7 +21,6 @@
           "health" : 4
         },
         "levelChoicePick" : 1,
-        "levelTalent" : true,
         "options" : "Choisissez un des deux talents."
       },
       "corruption" : {
@@ -36,7 +35,7 @@
         "mode" : "fixed",
         "value" : 0
       },
-      "languagesProfessions" : "Vous parlez le [murmurois](rule).",
+      "languagesProfessions" : "Vous parlez le [murmurois](/rule/murmurois).",
       "perception" : 1,
       "size" : "g1",
       "speed" : 10,
@@ -57,11 +56,11 @@
         },
         {
           "name" : "Pas feutré",
-          "text" : "Exemple de talent sans compteur : il s'affiche, rien de plus."
+          "text" : "Exemple de talent sans compteur : il s’affiche, rien de plus."
         }
       ]
     },
-    "descr" : "Peuple inventé pour les captures d'écran du Aide OSD. Les valeurs sont arbitraires.",
+    "descr" : "Peuple inventé pour les captures d’écran du Aide OSD. Les valeurs sont arbitraires.",
     "id" : "5fe78d77-2dee-5541-9dd1-ef99a91ad112",
     "name" : "Lumignon",
     "slug" : "lumignon",

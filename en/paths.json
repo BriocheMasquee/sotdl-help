@@ -39,8 +39,7 @@
           "gains" : {
             "health" : 2
           },
-          "levelChoicePick" : 1,
-          "levelTalent" : true
+          "levelChoicePick" : 1
         }
       },
       "level5Choice" : [
@@ -91,8 +90,7 @@
             "speed" : 1
           },
           "levelAttrChoice" : 2,
-          "levelChoicePick" : 1,
-          "levelTalent" : true
+          "levelChoicePick" : 1
         }
       },
       "level3Choice" : [

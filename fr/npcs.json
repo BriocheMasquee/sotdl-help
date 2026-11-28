@@ -19,7 +19,7 @@
       "creatureTraits" : [
         {
           "name" : "Mémoire des étagères",
-          "text" : "Exemple de trait de PNJ : texte d'affichage."
+          "text" : "Exemple de trait de PNJ : texte d’affichage."
         }
       ],
       "gabarit" : "g1",
@@ -27,7 +27,7 @@
       "perception" : 13,
       "speed" : 10
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "64c5e9d9-c9d4-5535-ab7a-7a20316a20d1",
     "name" : "Archiviste Mirelle",
     "slug" : "archiviste-mirelle",

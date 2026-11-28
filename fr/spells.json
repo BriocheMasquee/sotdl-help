@@ -9,7 +9,7 @@
       },
       "spellType" : "Utility"
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "e01a141c-8747-53dc-90ff-eb2fb7e43c41",
     "name" : "Brise-minute",
     "slug" : "brise-minute",
@@ -25,7 +25,7 @@
       "spellEffects" : [
         {
           "name" : "Effet",
-          "text" : "Exemple de texte d'effet."
+          "text" : "Exemple de texte d’effet."
         }
       ],
       "spellRank" : "1",
@@ -35,7 +35,7 @@
       },
       "spellType" : "Utility"
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "d7233396-ea47-5361-99bb-681bd2fd2aa2",
     "name" : "Courant ascendant",
     "slug" : "courant-ascendant",
@@ -51,7 +51,7 @@
       "spellEffects" : [
         {
           "name" : "Effet",
-          "text" : "Exemple d'attaque : jet de dégâts [1d6](/roll/1d6[Dégâts]/Bourrasque/damage)."
+          "text" : "Exemple d’attaque : jet de dégâts [1d6](/roll/1d6[Dégâts]/Bourrasque/damage)."
         }
       ],
       "spellRank" : "1",
@@ -61,7 +61,7 @@
       },
       "spellType" : "Attack"
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "6ccbf8f6-4f0d-5c0b-80d2-5570e78af812",
     "name" : "Bourrasque de poche",
     "slug" : "bourrasque-de-poche",
@@ -81,7 +81,7 @@
       },
       "spellType" : "Utility"
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "6eac66f4-b50e-5032-b474-52f4c505693b",
     "name" : "Voile de brume",
     "slug" : "voile-de-brume",
@@ -101,7 +101,7 @@
       },
       "spellType" : "Utility"
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "14b38a73-d173-5ad6-8797-77a66125d550",
     "name" : "Poussière fidèle",
     "slug" : "poussiere-fidele",
@@ -117,7 +117,7 @@
       "spellEffects" : [
         {
           "name" : "Effet",
-          "text" : "Exemple de texte d'effet."
+          "text" : "Exemple de texte d’effet."
         }
       ],
       "spellRank" : "1",
@@ -127,7 +127,7 @@
       },
       "spellType" : "Utility"
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "7cb6aaf3-425c-53a4-9c86-e56ebaf88295",
     "name" : "Mur de gravier",
     "slug" : "mur-de-gravier",

@@ -39,8 +39,7 @@
           "gains" : {
             "health" : 2
           },
-          "levelChoicePick" : 1,
-          "levelTalent" : true
+          "levelChoicePick" : 1
         }
       },
       "level5Choice" : [
@@ -68,7 +67,7 @@
       ],
       "pathType" : "Novice"
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "c94402b4-e6b1-56e6-9c87-dddddd57a5da",
     "name" : "Colporteur",
     "slug" : "colporteur",
@@ -91,8 +90,7 @@
             "speed" : 1
           },
           "levelAttrChoice" : 2,
-          "levelChoicePick" : 1,
-          "levelTalent" : true
+          "levelChoicePick" : 1
         }
       },
       "level3Choice" : [
@@ -142,7 +140,7 @@
       ],
       "pathType" : "Expert"
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "fcc52f2a-51ca-5caa-862f-26a8f6bd2180",
     "name" : "Veilleur",
     "slug" : "veilleur",
@@ -209,7 +207,7 @@
       ],
       "pathType" : "Expert"
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "569b8700-633d-538c-8508-146e127761d1",
     "name" : "Souffleur",
     "slug" : "souffleur",

@@ -233,6 +233,7 @@ main .sort { margin-block: 1.7rem 0.9rem; text-align: justify; hyphens: manual; 
 main .sort > h4 { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; column-gap: 0.7rem; margin: 0 0 0.4rem; padding: 0 0 0.3rem; border-block-end: 1px solid var(--color-accent); font-family: var(--font-title); font-size: 1.05rem; font-weight: 400; letter-spacing: 0; line-height: 1.15; text-transform: uppercase; color: var(--color-accent); text-align: left; }
 main .sort h4 .rang { flex: none; margin-inline-start: auto; padding: 0.08rem 0.55rem; font-family: var(--font-ui); font-size: 0.62rem; font-weight: 400; letter-spacing: 0.08em; white-space: nowrap; color: var(--color-accent); background: var(--color-table-veil); border: 1px solid var(--color-frame); border-radius: 999px; }
 main .sort > p { margin: 0 0 0.28rem; text-indent: 1.2em; }
+main .sort > p:has(> strong:first-child) { text-indent: 0; }   /* règle SotDL (2026-11-24) : une entrée spéciale d'un sort (nom en gras : « Jet d'attaque 20+. ») n'a pas de retrait de première ligne */
 main p.lancer, main .sort > p.lancer { margin: 0.2rem 0 0.3rem; text-align: right; text-indent: 0; }   /* bouton « Lancer 1d6 » d'un tableau sans titre (sorts) */
 main .sort > .regles.cadre + p { text-indent: 0; }
 main .sort strong { color: inherit; }

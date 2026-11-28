@@ -25,13 +25,13 @@
       "creatureSpecialAttacks" : [
         {
           "name" : "Nuage de poussière",
-          "text" : "Exemple d'attaque spéciale : texte d'affichage."
+          "text" : "Exemple d’attaque spéciale : texte d’affichage."
         }
       ],
       "creatureTraits" : [
         {
           "name" : "Furtif",
-          "text" : "Exemple de trait : texte d'affichage."
+          "text" : "Exemple de trait : texte d’affichage."
         }
       ],
       "gabarit" : "g1_2",
@@ -39,7 +39,7 @@
       "perception" : 11,
       "speed" : 10
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "46a21d52-e13c-5bfb-bcc4-bbdf8724d5c5",
     "name" : "Rôdeur de grenier",
     "slug" : "rodeur-de-grenier",
@@ -69,7 +69,7 @@
       "creatureSpecialActions" : [
         {
           "name" : "Appel au calme",
-          "text" : "Exemple d'action spéciale."
+          "text" : "Exemple d’action spéciale."
         }
       ],
       "creatureTraits" : [
@@ -83,7 +83,7 @@
       "perception" : 10,
       "speed" : 8
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "76d3a64b-7a9e-5100-91f0-5fc1a012c8d9",
     "name" : "Gardien de bibliothèque",
     "slug" : "gardien-de-bibliotheque",

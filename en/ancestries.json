@@ -21,7 +21,6 @@
           "health" : 4
         },
         "levelChoicePick" : 1,
-        "levelTalent" : true,
         "options" : "Choose one of the two talents."
       },
       "corruption" : {
@@ -36,7 +35,7 @@
         "mode" : "fixed",
         "value" : 0
       },
-      "languagesProfessions" : "You speak [Murmurish](rule).",
+      "languagesProfessions" : "You speak [Murmurish](/rule/murmurish).",
       "perception" : 1,
       "size" : "g1",
       "speed" : 10,

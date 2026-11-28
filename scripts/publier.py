@@ -34,7 +34,7 @@ for dossier, slug in MODULES.items():
                 if fn.startswith('.') or re.search(r' \d+(\.[^.]+)?$', fn): continue   # fichiers dupliqués par la synchronisation iCloud (« nom 2.ext »)
                 p = os.path.join(r, fn); z.write(p, os.path.relpath(p, os.path.join(RACINE, dossier)))
     manifeste = {'id': slug, 'name': m['name'], 'type': 'module', 'version': o.version, 'description': m.get('descr') or m.get('shortDescr', ''),
-                 'download': f'https://github.com/{DEPOT}/releases/download/{o.version}/{slug}.module', 'compatibility': {'minimum': '5.2.0'}}
+                 'download': f'https://github.com/{DEPOT}/releases/download/{o.version}/{slug}.module', 'compatibility': {'minimum': '5.3.0'}}
     mf = os.path.join(dist, slug + '.json'); open(mf, 'w', encoding='utf-8').write(json.dumps(manifeste, ensure_ascii=False, indent=2) + '\n')
     assets += [archive, mf]; print(f'  {slug} : {os.path.getsize(archive) // 1024} Ko')
 if erreurs: sys.exit('\n'.join(erreurs))

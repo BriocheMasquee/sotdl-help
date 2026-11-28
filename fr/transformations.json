@@ -13,7 +13,7 @@
         "mode" : "fixed",
         "value" : 0
       },
-      "eligibility" : "Exemple : un personnage vivant. Texte d'affichage seulement : la feuille ne vérifie rien.",
+      "eligibility" : "Exemple : un personnage vivant. Texte d’affichage seulement : la feuille ne vérifie rien.",
       "health" : 2,
       "insanity" : {
         "dice" : "1d3",
@@ -24,7 +24,7 @@
       "talent" : [
         {
           "name" : "Pâleur",
-          "text" : "Exemple de talent d'une transformation."
+          "text" : "Exemple de talent d’une transformation."
         },
         {
           "name" : "Écho",
@@ -33,7 +33,7 @@
         }
       ]
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "c2df56ac-d854-5f15-a57a-ab157b65763e",
     "name" : "Reflet",
     "slug" : "reflet",

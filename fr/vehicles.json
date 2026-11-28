@@ -26,17 +26,17 @@
       "vehicleSpecialActions" : [
         {
           "name" : "Rafale",
-          "text" : "Exemple d'action spéciale de véhicule."
+          "text" : "Exemple d’action spéciale de véhicule."
         }
       ],
       "vehicleTraits" : [
         {
           "name" : "Voile pliante",
-          "text" : "Exemple de trait de véhicule : texte d'affichage."
+          "text" : "Exemple de trait de véhicule : texte d’affichage."
         }
       ]
     },
-    "descr" : "Exemple fictif de l'Aide OSD.",
+    "descr" : "Exemple fictif de l’Aide OSD.",
     "id" : "4e330d53-b67d-54d9-bc76-8de28dff8621",
     "name" : "Chariot à voile",
     "slug" : "chariot-a-voile",
